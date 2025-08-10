@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "05B_pet_breeds"
+  site-url: "https://QinJiojio.github.io/05B_pet_breeds"
+  description: "pet-breeds"
+  repo-branch: main
+  repo-url: "https://github.com/QinJiojio/05B_pet_breeds"
